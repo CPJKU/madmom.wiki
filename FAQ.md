@@ -12,3 +12,5 @@ Right now this is a loose collection of some Q&A:
 **Q:** I get out of bounds errors, tests fails or other weird errors  
 **A:** Make sure that you have recent numpy, scipy and cython versions installed and that your compiled modules are up to date. Update them with `pip install --upgrade numpy scipy cython` and `python setup.py build_ext --inplace`.
 
+**Q:** I get `UnicodeDecodeError: 'ascii' codec can't decode byte 0x...` during installation  
+**A:** Try setting your locale to a suitable values, e.g. `export LC_ALL=en_US.UTF-8`.
