@@ -14,3 +14,6 @@ Right now this is a loose collection of some Q&A:
 
 **Q:** I get `UnicodeDecodeError: 'ascii' codec can't decode byte 0x...` during installation  
 **A:** Try setting your locale to a suitable values, e.g. `export LC_ALL=en_US.UTF-8`.
+
+**Q:** I get weird errors on Windows in `single` mode  
+**A:** Try disabling multiprocessing altogether by passing `-j 1` on the command line or setting `num_threads=1` otherwise.
